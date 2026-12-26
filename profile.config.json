@@ -1,0 +1,311 @@
+{
+  "$schema": "./profile.config.schema.json",
+  "github": {
+    "username": "kaizen2310",
+    "featuredRepos": [
+      {
+        "repo": "kaizen2310/RepoDigest",
+        "description": "Turns a GitHub repo into a structured digest with source-cited streaming Q&A.",
+        "solidButton": true,
+        "ctaLabel": "View repo",
+        "ctaArrow": "\u2197",
+        "showRepoPath": false,
+        "projectUrl": "https://github.com/kaizen2310/RepoDigest",
+        "showBanner": true,
+        "autoOgImage": true,
+        "ogSourceUrl": "https://github.com/kaizen2310/RepoDigest",
+        "bannerUrl": ""
+      },
+      {
+        "repo": "kaizen2310/HammerTime",
+        "description": "Real-time auction system with concurrent bidding and synced client state.",
+        "solidButton": true,
+        "ctaLabel": "View repo",
+        "ctaArrow": "\u2197",
+        "showRepoPath": false,
+        "projectUrl": "https://github.com/kaizen2310/HammerTime",
+        "showBanner": true,
+        "autoOgImage": true,
+        "ogSourceUrl": "https://github.com/kaizen2310/HammerTime",
+        "bannerUrl": ""
+      }
+    ],
+    "moreRepos": [
+      {
+        "repo": "ReleaseShield"
+      },
+      {
+        "repo": "Reframe"
+      },
+      {
+        "repo": "SafeBrowse"
+      },
+      {
+        "repo": "LogSentinel",
+        "description": "ML anomaly detection for distributed system logs."
+      },
+      {
+        "repo": "QuoteChatbot",
+        "description": "NLP quote recommendation chatbot built with Rasa."
+      }
+    ]
+  },
+  "projects": {
+    "bannersEnabled": true,
+    "autoOgImages": true,
+    "bannerHeight": 220,
+    "bannerFit": "contain"
+  },
+  "profile": {
+    "name": "Shreeparth",
+    "handle": "@kaizen2310",
+    "role": "btech it undergrad \u00b7 vit pune",
+    "intro": "Engineering full-stack tools, real-time apps & AI powered systems.",
+    "status": "building RepoDigest, HammerTime & Reframe",
+    "focus": "Full-Stack / AI",
+    "state": "active",
+    "papers": [
+      {
+        "title": "A Deep Learning System for Detecting and Categorizing Anomalies in Distributed Systems Using Log Data",
+        "venue": "IEEE ETCOM \u00b7 Nov 2025",
+        "url": "https://www.researchgate.net/publication/403188417_A_Deep_Learning_System_for_Detecting_and_Categorizing_Anomalies_in_Distributed_Systems_Using_Log_Data"
+      },
+      {
+        "title": "Prediction of Heart Disease Through Machine Learning Approach",
+        "venue": "ResearchGate \u00b7 Jun 2026",
+        "url": "https://www.researchgate.net/publication/398224868_Prediction_of_Heart_Disease_Through_Machine_Learning_Approach"
+      }
+    ],
+    "links": [
+      {
+        "label": "portfolio",
+        "url": "https://shreeparth.vercel.app/"
+      },
+      {
+        "label": "work",
+        "url": "https://shreeparth.vercel.app/#work"
+      },
+      {
+        "label": "linkedin",
+        "url": "https://www.linkedin.com/in/shreeparthtorawane"
+      },
+      {
+        "label": "mail",
+        "url": "mailto:shreeparthtorawane@gmail.com"
+      }
+    ]
+  },
+  "presetMode": "rotate-daily",
+  "activePreset": "emerald",
+  "themePresets": {
+    "emerald": {
+      "label": "Emerald",
+      "theme": {
+        "accent": "#10b981",
+        "accentText": "#34d399",
+        "selected": "#0c2d25",
+        "ok": "#34d399",
+        "auroraPalette": [
+          "#071012",
+          "#0a2622",
+          "#0d473d",
+          "#107861",
+          "#10b981",
+          "#6ee7b7"
+        ],
+        "buttonBorder": "#059669",
+        "buttonText": "#061410"
+      },
+      "lightTheme": {
+        "accent": "#047857",
+        "accentText": "#047857",
+        "selected": "#d1fae5",
+        "ok": "#047857",
+        "buttonBorder": "#065f46",
+        "buttonText": "#ffffff"
+      }
+    },
+    "blue": {
+      "label": "Electric Blue",
+      "theme": {
+        "accent": "#3b82f6",
+        "accentText": "#60a5fa",
+        "selected": "#0f2447",
+        "ok": "#60a5fa",
+        "auroraPalette": [
+          "#0c1017",
+          "#1b2a44",
+          "#24457f",
+          "#2f66c9",
+          "#5b95f0",
+          "#a9c8ff"
+        ],
+        "buttonBorder": "#2563eb",
+        "buttonText": "#ffffff"
+      },
+      "lightTheme": {
+        "accent": "#1d4ed8",
+        "accentText": "#1d4ed8",
+        "selected": "#dbeafe",
+        "ok": "#1d4ed8",
+        "buttonBorder": "#1e40af",
+        "buttonText": "#ffffff"
+      }
+    },
+    "crimson": {
+      "label": "Crimson Ember",
+      "theme": {
+        "accent": "#e11d48",
+        "accentText": "#fb7185",
+        "selected": "#36111c",
+        "ok": "#fb7185",
+        "auroraPalette": [
+          "#12090b",
+          "#2d1118",
+          "#5a1b28",
+          "#9f2a3e",
+          "#e11d48",
+          "#fda4af"
+        ],
+        "buttonBorder": "#be123c",
+        "buttonText": "#ffffff"
+      },
+      "lightTheme": {
+        "accent": "#be123c",
+        "accentText": "#be123c",
+        "selected": "#ffe4e6",
+        "ok": "#be123c",
+        "buttonBorder": "#9f1239",
+        "buttonText": "#ffffff"
+      }
+    },
+    "carbon": {
+      "label": "Monochrome Carbon",
+      "theme": {
+        "accent": "#e2e8f0",
+        "accentText": "#f1f5f9",
+        "selected": "#1f242d",
+        "ok": "#e5e7eb",
+        "auroraPalette": [
+          "#0b0d12",
+          "#272d38",
+          "#434c5c",
+          "#6c7686",
+          "#b2bac6",
+          "#f8fafc"
+        ],
+        "buttonBorder": "#6b7280",
+        "buttonText": "#0d1117",
+        "streakPalette": [
+          "#19202a",
+          "#333b48",
+          "#525c6e",
+          "#8a94a6",
+          "#f1f5f9"
+        ]
+      },
+      "lightTheme": {
+        "accent": "#18181b",
+        "accentText": "#18181b",
+        "selected": "#e4e4e7",
+        "ok": "#18181b",
+        "buttonBorder": "#27272a",
+        "buttonText": "#ffffff"
+      }
+    },
+    "gold": {
+      "label": "Gold",
+      "theme": {
+        "accent": "#eab308",
+        "accentText": "#facc15",
+        "selected": "#33260b",
+        "ok": "#facc15",
+        "auroraPalette": [
+          "#110e07",
+          "#2b210d",
+          "#523d14",
+          "#8a6719",
+          "#eab308",
+          "#fef08a"
+        ],
+        "buttonBorder": "#ca8a04",
+        "buttonText": "#141004"
+      },
+      "lightTheme": {
+        "accent": "#a16207",
+        "accentText": "#a16207",
+        "selected": "#fef9c3",
+        "ok": "#a16207",
+        "buttonBorder": "#854d0e",
+        "buttonText": "#ffffff"
+      }
+    }
+  },
+  "theme": {
+    "page": "#0d1117",
+    "panel": "#131820",
+    "well": "#19202a",
+    "text1": "#f0f6fc",
+    "text2": "#b8c4d0",
+    "text3": "#7d8b99",
+    "line": "#28323e",
+    "lineFaint": "#1f2731",
+    "accent": "#10b981",
+    "accentText": "#34d399",
+    "selected": "#0c2d25",
+    "ok": "#34d399",
+    "warn": "#94a3b8",
+    "fail": "#e2e8f0",
+    "languageFallback": "#7d8b99",
+    "auroraPalette": [
+      "#071012",
+      "#0a2622",
+      "#0d473d",
+      "#107861",
+      "#10b981",
+      "#6ee7b7"
+    ],
+    "buttonBorder": "#059669",
+    "buttonText": "#061410"
+  },
+  "lightTheme": {
+    "page": "#ffffff",
+    "panel": "#f6f8fa",
+    "well": "#eef2f6",
+    "text1": "#0f172a",
+    "text2": "#334155",
+    "text3": "#64748b",
+    "line": "#d0d7de",
+    "lineFaint": "#e5e9f0",
+    "accent": "#047857",
+    "accentText": "#047857",
+    "selected": "#d1fae5",
+    "ok": "#047857",
+    "buttonBorder": "#065f46",
+    "buttonText": "#ffffff"
+  },
+  "motion": {
+    "enabled": true,
+    "speed": 1,
+    "auroraDuration": 9,
+    "auroraFps": 30,
+    "pendingDuration": 0.8
+  },
+  "effects": {
+    "dither": true,
+    "ditherScale": 4,
+    "ditherStrength": 0.84,
+    "animatedAurora": true,
+    "pendingMark": true
+  },
+  "layout": {
+    "width": 880,
+    "projectColumns": 2,
+    "showStats": true,
+    "showUpdatedAt": true
+  },
+  "rank": {
+    "enabled": false,
+    "country": "IN"
+  }
+}
