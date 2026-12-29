@@ -10,7 +10,7 @@
         "ctaLabel": "View repo",
         "ctaArrow": "\u2197",
         "showRepoPath": false,
-        "projectUrl": "https://github.com/kaizen2310/RepoDigest",
+        "projectUrl": "https://repodigest.vercel.app",
         "showBanner": true,
         "autoOgImage": true,
         "ogSourceUrl": "https://github.com/kaizen2310/RepoDigest",
@@ -23,7 +23,7 @@
         "ctaLabel": "View repo",
         "ctaArrow": "\u2197",
         "showRepoPath": false,
-        "projectUrl": "https://github.com/kaizen2310/HammerTime",
+        "projectUrl": "https://hammertime-auction.vercel.app",
         "showBanner": true,
         "autoOgImage": true,
         "ogSourceUrl": "https://github.com/kaizen2310/HammerTime",
@@ -59,7 +59,7 @@
   "profile": {
     "name": "Shreeparth",
     "handle": "@kaizen2310",
-    "role": "btech it undergrad \u00b7 vit pune",
+    "role": " Final year B.tech IT undergrad \u00b7 vit pune",
     "intro": "Engineering full-stack tools, real-time apps & AI powered systems.",
     "status": "building RepoDigest, HammerTime & Reframe",
     "focus": "Full-Stack / AI",
@@ -67,13 +67,13 @@
     "papers": [
       {
         "title": "A Deep Learning System for Detecting and Categorizing Anomalies in Distributed Systems Using Log Data",
-        "venue": "IEEE ETCOM \u00b7 Nov 2025",
-        "url": "https://www.researchgate.net/publication/403188417_A_Deep_Learning_System_for_Detecting_and_Categorizing_Anomalies_in_Distributed_Systems_Using_Log_Data"
+        "venue": "IEEE ETCOM \u00b7 March 2026",
+        "url": "https://ieeexplore.ieee.org/document/11436836"
       },
       {
         "title": "Prediction of Heart Disease Through Machine Learning Approach",
-        "venue": "ResearchGate \u00b7 Jun 2026",
-        "url": "https://www.researchgate.net/publication/398224868_Prediction_of_Heart_Disease_Through_Machine_Learning_Approach"
+        "venue": "IEEE EmergIN \u00b7 April 2025",
+        "url": "https://ieeexplore.ieee.org/document/10961082"
       }
     ],
     "links": [
