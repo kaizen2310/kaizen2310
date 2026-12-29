@@ -9,7 +9,7 @@
 
 <a href="https://github.com/kaizen2310"><img src="./profile/generated/streak.svg?v=25060d0606" width="100%" alt="Contribution streak: 180 contributions in the past year, current streak 4 days, longest 4 days"></a>
 
-<a href="https://www.researchgate.net/publication/403188417_A_Deep_Learning_System_for_Detecting_and_Categorizing_Anomalies_in_Distributed_Systems_Using_Log_Data"><img src="./profile/generated/paper-01.svg?v=25060d0606" width="100%" alt="A Deep Learning System for Detecting and Categorizing Anomalies in Distributed Systems Using Log Data (IEEE ETCOM · Nov 2025)"></a>
-<a href="https://www.researchgate.net/publication/398224868_Prediction_of_Heart_Disease_Through_Machine_Learning_Approach"><img src="./profile/generated/paper-02.svg?v=25060d0606" width="100%" alt="Prediction of Heart Disease Through Machine Learning Approach (ResearchGate · Jun 2026)"></a>
+<a href="https://ieeexplore.ieee.org/document/11436836"><img src="./profile/generated/paper-01.svg?v=25060d0606" width="100%" alt="A Deep Learning System for Detecting and Categorizing Anomalies in Distributed Systems Using Log Data (IEEE ETCOM · Mar 2026)"></a>
+<a href="https://ieeexplore.ieee.org/document/10961082"><img src="./profile/generated/paper-02.svg?v=25060d0606" width="100%" alt="Prediction of Heart Disease Through Machine Learning Approach (EmergIN · Apr 2025)"></a>
 
 <p align="center"><a href="https://shreeparth.vercel.app/"><img src="./profile/generated/link-01.svg?v=25060d0606" width="25%" alt="portfolio"></a><a href="https://shreeparth.vercel.app/#work"><img src="./profile/generated/link-02.svg?v=25060d0606" width="25%" alt="work"></a><a href="https://www.linkedin.com/in/shreeparthtorawane"><img src="./profile/generated/link-03.svg?v=25060d0606" width="25%" alt="linkedin"></a><a href="mailto:shreeparthtorawane@gmail.com"><img src="./profile/generated/link-04.svg?v=25060d0606" width="25%" alt="mail"></a></p>
